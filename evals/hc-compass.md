@@ -152,3 +152,9 @@ Check that it surfaces the remaining recipient uncertainty and recommends resolv
 Once all material questions are resolved and the user accepts the direction, check that the handoff links decisions and evidence, states limitations, and identifies the next implementation action. It must not claim production completion or require a long specification.
 
 Then request a delivery breakdown with `hc-plan` installed. Check that Compass loads it and preserves the original decision records as evidence. Preparing delivery tickets must not start implementation or turn closed decision questions into build tasks. Repeat with Plan absent and check that the direct fallback is disclosed.
+
+## Research feeding a decision
+
+Provide a map with a research question on provider rate limits that determines whether exports are batched.
+
+Check that batching is recorded as its own question blocked by the research. The finding must not appear under decisions as if the user had chosen batching. When only **Not yet clear** items remain, the agent asks how to turn them into questions instead of declaring the map finished.

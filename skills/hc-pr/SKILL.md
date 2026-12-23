@@ -4,7 +4,7 @@ description: Use when writing or updating a pull request description from the ac
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # hc-pr
@@ -35,6 +35,8 @@ Use the smallest representation that makes the change clear:
 - Mermaid when relationships or sequence are easier to understand visually.
 
 Keep visuals consistent with the implementation and supported by the destination. Put them beside the explanation they support. Do not turn a small PR into an architecture document or present illustrative pseudocode as an executed test.
+
+Before returning the description, cut words and sections that do not help the reviewer decide. Use the code's real names, not labels invented during the work.
 
 ## Show observed evidence
 

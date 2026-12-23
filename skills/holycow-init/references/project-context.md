@@ -26,7 +26,7 @@ Reuse a short pointer in the actual instruction entry files used by the requeste
 
 Omit irrelevant categories instead of creating empty sections. Record unresolved consequential choices as unresolved. A documentation-only project need not acquire a test framework, and a new project need not acquire a tracker.
 
-Reuse existing quality requirements rather than creating a competing checklist or mandatory `CONSTRAINTS.md`. If a consequential requirement is missing, recommend a measurable check and where it belongs. A measured baseline is evidence for a proposed budget, not automatic agreement to enforce it. Do not import arbitrary coverage percentages, latency targets, or rollout thresholds.
+Reuse existing quality requirements rather than creating a competing checklist or mandatory `CONSTRAINTS.md`. If a consequential requirement is missing, recommend a measurable check and where it belongs. Call a check enforced only when its command is known to fail on a violation; some scanners report findings and still exit 0. A measured baseline is evidence for a proposed budget, not automatic agreement to enforce it. Do not import arbitrary coverage percentages, latency targets, or rollout thresholds.
 
 ## Tracker conventions
 

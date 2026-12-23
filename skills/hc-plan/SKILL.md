@@ -4,7 +4,7 @@ description: Use when the user wants to turn agreed ideas, decisions, a plan, or
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # hc-plan
@@ -25,11 +25,11 @@ Do not repeat a full interview. Ask only about gaps that change scope, expected 
 
 ## Produce the right-sized brief
 
-Honor the requested output: a brief, tickets, or both. A small change may need one ticket with its brief included. Reuse a suitable existing specification instead of rewriting it. A long user-story inventory or a separate specification document is not mandatory.
+Honor the requested output: a brief, tickets, or both. A small change may need one ticket with its brief included. Reuse a suitable existing specification instead of rewriting it. For a change to behavior that is already specified and shipped, brief only the difference: current behavior, new behavior, and what must not change. Link the original and update it after the change ships. A long user-story inventory or a separate specification document is not mandatory.
 
 Capture only what an implementer needs:
 
-- **Outcome and scope:** The problem, intended behavior, affected users or systems, and explicit exclusions.
+- **Outcome and scope:** The problem, intended behavior, affected users or systems, and explicit exclusions. List deferred ideas separately with a reason, so they are neither lost nor built by accident.
 - **Accepted decisions:** Relevant contracts, constraints, and links to canonical decisions or experiments. Preserve important failure and recovery behavior.
 - **Acceptance criteria:** Observable results that establish success, including consequential edge cases. Do not invent thresholds or turn implementation steps into acceptance criteria.
 - **Verification:** Where the behavior can be exercised and what evidence is required. Prefer existing test boundaries and behavior-level checks; identify materially new test boundaries as proposals. Link the project's standing quality requirements separately from task-specific acceptance criteria; both apply.

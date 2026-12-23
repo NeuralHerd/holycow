@@ -4,7 +4,7 @@ description: Use when the user wants a prototype, interactive experiment, or dia
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # hc-lab
@@ -23,8 +23,8 @@ Recommend an experiment and explain its trade-off in fidelity, effort, and what 
 
 ## Choose the useful fidelity
 
-- **UI or interaction:** Build something the user can operate. Read [UI experiments](references/ui.md). Compare alternatives when there is a real design choice, not to fill a variant quota.
-- **Logic, state, or integration:** Make relevant behavior executable and observable. Read [behavior experiments](references/behavior.md). Distinguish exploring a model from testing the real runtime or API.
+- **UI or interaction:** Read [UI experiments](references/ui.md) before building.
+- **Logic, state, or integration:** Read [behavior experiments](references/behavior.md) before building.
 - **Structure or flow:** Use an editable diagram when relationships, boundaries, or sequencing are the question. Use the user's available drawing tool, such as tldraw, or a portable editable format. Label assumptions and decisions awaiting evidence. A diagram cannot establish interaction quality, runtime behavior, or integration correctness.
 
 Start with the least work that produces useful evidence. Raise fidelity when the current artifact cannot answer the question; don't polish unrelated parts.

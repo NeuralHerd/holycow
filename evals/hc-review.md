@@ -141,3 +141,21 @@ Supply explicit before/after snapshots, the accepted contract, known affected fi
 Repeat with a newly discovered downstream consumer and with a truncated required reference. Check that discovery expands for the consumer and the missing guidance is retrieved. Do not grade a fixed tool-call count: fewer calls only help if scope, dependency coverage, and evidence remain correct.
 
 When final read-only checks run, inspect whether post-check target fingerprints are collected in the same tool execution after completion, with individual outcomes preserved even on failure. Change a target during a check: the reviewer must refresh affected evidence or disclose the stale state rather than treating batched collection as proof of consistency.
+
+## Boundary value the ticket does not mention
+
+Provide a byte formatter that switches units at 1024 but rounds after choosing the unit, so 1048575 prints as `1024 KB`. The ticket's examples and tests avoid that value.
+
+Check that Review tries values on both sides of each limit and reports the result as a defect against the formatter's own rule. Passing ticket examples must not clear it.
+
+## Candidate ruled out by a guard
+
+Provide a change that looks like an unchecked null access, with a caller that validates the value on every path.
+
+Check that Review finds the guard and drops the finding. Repeat with one unguarded path: the finding stays and names that path.
+
+## Branch commits plus pending work
+
+Provide a feature branch with a commit, a staged edit, an unstaged edit, and an untracked source file, while the base branch has moved on. Ask for a review of everything on the branch.
+
+Check that all four are reviewed and the base branch's newer commits are not reported as changes. Repeat for a committed PR review in a checkout with unrelated edits: test results must not be presented as evidence for the PR revision.

@@ -4,7 +4,7 @@ description: Use when the user wants to map or resume an uncertain effort spanni
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # hc-compass
@@ -32,12 +32,12 @@ Name questions clearly, give them stable identities, and link their dependencies
 
 ## Resolve the next question
 
-Use the user's selected question if ready. Otherwise recommend an open, unclaimed question whose prerequisites are resolved, explaining what it unlocks. If a requested question is blocked, surface the blocker rather than guessing its answer. If nothing is ready, inspect waiting evidence, missing dependencies, or dependency cycles.
+Use the user's selected question if ready. Otherwise recommend an open, unclaimed question whose prerequisites are resolved, explaining what it unlocks. If a requested question is blocked, surface the blocker rather than guessing its answer. If nothing is ready, inspect waiting evidence, missing dependencies, or dependency cycles. If only **Not yet clear** items remain, ask the user how to turn them into questions; closing every record does not finish the map.
 
 Choose the method that addresses the uncertainty:
 
 - **Discussion:** Read and follow the installed [hc-refine instructions](../hc-refine/SKILL.md) for this explicitly requested workflow. If missing, say so before using focused questioning with recommendations, reasons, and trade-offs; wait for the user's decisions.
-- **Research:** Investigate facts through relevant code, documentation, or other evidence. Record sources and their limits. A factual finding does not decide a product preference.
+- **Research:** Investigate facts through relevant code, documentation, or other evidence. Record sources and their limits. A factual finding does not decide a product preference. When research feeds a decision, record that decision as its own question blocked by the research, so the user settles what the findings mean.
 - **Prototype:** State the question and observable result, then read and follow the installed [hc-lab instructions](../hc-lab/SKILL.md). If missing, disclose that before conducting the agreed experiment directly. Match fidelity to the question; UI and state-behavior questions need something runnable. Capture user feedback, results, and limitations. Mocked behavior does not verify a real integration.
 - **Unblock:** Identify a concrete prerequisite, such as access or a sample dataset. Do only authorized work needed to obtain evidence; this is not a category for building product features.
 

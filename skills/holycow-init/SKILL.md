@@ -4,7 +4,7 @@ description: Use when the user wants to initialize, inspect, or refresh a reposi
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # holycow-init
@@ -25,7 +25,7 @@ Establish the requested repository or workspace boundary and whether the user wa
 
 Check current working changes and applicable instructions before editing. Use safe repository metadata, manifests, scripts, CI configuration, relevant agent instructions, planning records, and documentation pointers. Avoid broad source scans or reading entire global configurations when targeted inspection is sufficient.
 
-Identify existing tracker choices, glossary and decision locations, check commands and working directories, standing quality requirements, repository relationships, and workflow constraints. A GitHub remote identifies code hosting, not necessarily the issue tracker. A monorepo does not by itself require multiple glossaries.
+Identify existing tracker choices, glossary and decision locations, check commands and working directories, standing quality requirements, repository relationships, and workflow constraints. A GitHub remote identifies code hosting, not necessarily the issue tracker. A monorepo does not by itself require multiple glossaries; split one only where the same word correctly means different things in different parts.
 
 Inspect any existing HolyCow context first. Read [project context](references/project-context.md) before creating or updating it. Reuse canonical documents and link to them rather than copying their contents into another configuration.
 
@@ -63,7 +63,7 @@ Report capability checks with the harness or environment where observed. Do not 
 
 On a rerun, update only changed facts or broken pointers, preserve human edits, and avoid duplicate configuration or instruction sections. Re-read affected files before writing if other work may have changed them. An unchanged setup should need no file edits.
 
-Verify written content, links, command locations, and discovery from the requested consumers. Check that recorded conventions still match their canonical sources. Do not create test issues or publish changes merely to prove connectivity.
+Verify written content, links, command locations, and discovery from the requested consumers. Check that recorded conventions still match their canonical sources. When a document may be stale, compare when it and the code it describes last changed in version control. If shallow or diverged history hides the order, report that it cannot be determined. Do not create test issues or publish changes merely to prove connectivity.
 
 Return the actual context location and changed files, what was verified and where, what remains untested or unavailable, and the next useful action. Describe partial setup accurately and preserve completed work if a later operation fails. Reconcile existing results before retrying.
 

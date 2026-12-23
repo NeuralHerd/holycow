@@ -21,9 +21,9 @@ An empty tracked diff does not establish that there is nothing to review until t
 
 For an explicit comparison of two revisions, compare those endpoints, for example `git diff <base> <target>`. For changes introduced by a branch or PR, use its verified base and head and the appropriate merge-base comparison, commonly `git diff <base>...<head>`. Three-dot comparison means merge-base to head; it is not interchangeable with an exact endpoint comparison.
 
-For PR review, inspect the actual PR revisions through available tools or a matching local checkout. Local files from another revision are not evidence of the PR's content. Do not silently include local pending work in a committed review.
+For PR review, inspect the actual PR revisions through available tools or a matching local checkout. Local files from another revision are not evidence of the PR's content. Do not silently include local pending work in a committed review. Before running checks for a committed review, confirm that the checkout is at the reviewed head with no uncommitted changes, and name that revision with the results. Otherwise they may describe code that is not in the change.
 
-If the user includes pending changes with branch work, review the combined result against the selected baseline and include relevant new files. Avoid counting overlapping staged, unstaged, and committed hunks as separate defects.
+If the user includes pending changes with branch work, review the combined result with `git diff --merge-base <base>` (Git 2.30 or later), which covers commits plus staged and unstaged edits. Add relevant new files from `git ls-files --others --exclude-standard`, which that diff omits. Avoid counting overlapping staged, unstaged, and committed hunks as separate defects.
 
 Unmerged index entries indicate an incomplete merge. Surface that state and avoid describing a review of conflict markers or partial content as a completed review of the intended result.
 

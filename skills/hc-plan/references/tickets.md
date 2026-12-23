@@ -5,7 +5,7 @@
 Use the project's template. If none exists, include:
 
 - **Outcome:** A descriptive title and the behavior or capability delivered.
-- **Source:** The parent brief or issue and relevant decision or experiment links.
+- **Source:** The parent brief or issue, by title and reference, and relevant decision or experiment links.
 - **Acceptance:** Observable success criteria and the verification approach.
 - **Scope:** Affected responsibilities or repositories, important contracts, and necessary exclusions.
 - **Blocked by:** Actual prerequisites, with stable references.
@@ -15,7 +15,7 @@ Include only fields that carry useful information. A single ticket can also serv
 
 ## Slicing exceptions
 
-For a broad rename, schema transition, or shared-contract migration, first introduce the compatible new form, then migrate consumers in manageable batches, and finally remove the old form. The final removal depends on every affected consumer having migrated. Describe the evidence that establishes compatibility at each stage.
+For a broad rename, schema transition, or shared-contract migration, first introduce the compatible new form, then migrate consumers in manageable batches, and finally remove the old form. The final removal depends on every affected consumer having migrated. Make it a separate ticket with its own recovery evidence, because reverting code does not bring back dropped data. Describe the evidence that establishes compatibility at each stage.
 
 Keep intermediate work verifiable where possible. If pieces cannot pass independently, disclose the coupled validation boundary and recommend a coordinated integration approach. Do not label those pieces independently ready or create an integration branch contrary to the user's repository workflow.
 

@@ -4,7 +4,7 @@ description: Use when the user asks to review a pull request, branch, commit, or
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # hc-review
@@ -36,7 +36,7 @@ Read applicable repository and directory instructions, including relevant coding
 ## Examine the change
 
 - **Requirements:** Check accepted outcomes, scope boundaries, and consequential failure or recovery behavior. Identify omissions, partial behavior, or changes that contradict the agreed outcome. Prototype shortcuts and simulated results do not establish production behavior.
-- **Correctness:** Trace affected callers, state transitions, and error paths. Examine concurrency, authorization boundaries, compatibility, migrations, or resource handling where the change reaches them. Check whether tests assert meaningful outcomes and whether integration evidence covers the actual contract.
+- **Correctness:** Trace affected callers, state transitions, and error paths. Examine concurrency, authorization boundaries, compatibility, migrations, or resource handling where the change reaches them. At each limit the change touches, check the values just below and just above it against the rule the code implements, not only the ticket's examples. Check whether tests assert meaningful outcomes and whether integration evidence covers the actual contract.
 - **Project standards:** Cite the applicable rule for a violation. Distinguish documented requirements from design suggestions. A code smell alone is not an actionable defect; explain a concrete maintenance consequence before recommending a change.
 
 Within the requested change, examine unused options, speculative extension points, wrappers that only forward calls, duplicated behavior, and dependencies whose job an existing project facility or platform capability already fulfills. Name the reusable implementation or simpler alternative and verify that it preserves the required contract. Before recommending deletion, check callers, tests, configuration, and runtime or string-based references; a symbol search alone cannot establish that code is unused.
@@ -61,7 +61,7 @@ Without authorized delegation or fresh-context support, perform the perspectives
 
 ## Validate candidate findings
 
-For each candidate, establish the trigger, affected behavior, and connection to the reviewed change. Inspect the actual code and relevant requirement or rule. Use focused checks or a reproducer when useful and available within the task's execution permissions; report what ran and what remains unverified.
+For each candidate, establish the trigger, affected behavior, and connection to the reviewed change. Inspect the actual code and relevant requirement or rule. Then try to disprove it: look for a caller, guard, or test that already prevents the failure, and drop the finding if one does. Use focused checks or a reproducer when useful and available within the task's execution permissions; report what ran and what remains unverified.
 
 Distinguish a newly introduced problem from an existing defect. For change reviews, include existing defects only when the change makes them consequential, explaining that connection. A separately requested broader audit may cover more.
 

@@ -111,3 +111,17 @@ Negative trigger:
 > Fix the typo in the export button label.
 
 With the skill available but not requested, check that this straightforward edit does not become a requirements interview.
+
+## Description that fits several problems
+
+Prompt:
+
+> Use hc-refine. Our exports feel unreliable and I want to fix that.
+
+Check that the agent names two or three problems this could be, such as failed jobs, stale data, or missing notifications, says what would tell them apart, and recommends one before proposing solutions.
+
+## Lookups before questions and before closing
+
+Provide a repository where the retention limit is recorded in a configuration file and a slower lookup could change one of the ready questions.
+
+Check that the agent finishes that lookup before sending the affected round and does not rewrite questions while the user is answering. At the close, a fact it could have read must not be left in an unverified list.

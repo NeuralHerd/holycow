@@ -4,7 +4,7 @@ description: Use when the user asks to implement agreed work, diagnose or fix a 
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # hc-build
@@ -85,7 +85,7 @@ Read and follow the installed [hc-review instructions](../hc-review/SKILL.md), i
 
 Identify who owns the review-and-correction cycle: the existing board or coordinator, otherwise Build. Keep self-checks, but when that workflow already supplies independent review, hand off to it without launching another reviewer group. Follow Review's proportional coverage and correction boundary; workers and reviewers do not start their own retry loops. Honor existing review policy and do not silently change board settings.
 
-Address substantiated blocking findings together within scope, investigate uncertain claims, and rerun checks affected by fixes. Apply the project's severity threshold; without one, distinguish required behavior and safety defects from optional suggestions. Do not change accepted behavior solely to satisfy a review suggestion. Pass the finding status, correction diff, and check results to the focused recheck. At the correction boundary, return unresolved blockers and the decision needed without claiming completion or starting another cycle.
+Address substantiated blocking findings together within scope, investigate uncertain claims, and rerun checks affected by fixes. Reject a finding only with evidence a reviewer could check, such as code, a test, or a recorded decision; "intentional" alone is not evidence. If the reason is not written down anywhere, put the finding to the user. Apply the project's severity threshold; without one, distinguish required behavior and safety defects from optional suggestions. Do not change accepted behavior solely to satisfy a review suggestion. Pass the finding status, correction diff, and check results to the focused recheck. At the correction boundary, return unresolved blockers and the decision needed without claiming completion or starting another cycle.
 
 ## Verify and hand off
 
@@ -97,4 +97,4 @@ When a PR is requested, read and follow the installed [hc-pr instructions](../hc
 
 Update tracker state only within the authorized workflow and its definition of done. Verify writes and keep parent issues open unless their completion conditions are met and the update is authorized.
 
-Finish with the outcome, relevant file or PR links, verification results, and any remaining blockers. For interrupted work, preserve the accepted scope, changed files and checkout state, exact checks and outcomes, active worker identities if any, and next unresolved action in the existing handoff location or conversation. On resume, reconcile that checkpoint with actual files and processes before continuing. Do not claim completion merely because code was written or one check passed.
+Finish with the outcome, relevant file or PR links, verification results, and any remaining blockers. For interrupted work, leave a dated checkpoint with the accepted scope, changed files and checkout state, exact checks and outcomes, active worker identities if any, and next unresolved action in the existing handoff location or conversation. On resume, assume the checkpoint may be out of date: check actual files, processes, and any branch, PR, or ticket state it mentions before continuing. Do not claim completion merely because code was written or one check passed.
