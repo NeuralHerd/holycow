@@ -12,6 +12,8 @@ Before 1.0.0, changes that would be major bump the minor version, and everything
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-23
+
 ### Changed
 
 - Build takes mock behavior from the real dependency's contract, proves that a gate can fail before relying on it, tests the shared assumption after two failed fixes, and corrects the source of an invalid state instead of guarding against it.
@@ -45,5 +47,6 @@ First versioned release: holycow-guide, holycow-init, hc-compass, hc-refine, hc-
 
 - The documentation website, now built by the neuralherd.dev repository, and the BossGoat references.
 
-[Unreleased]: https://github.com/NeuralHerd/holycow/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/NeuralHerd/holycow/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/NeuralHerd/holycow/releases/tag/v0.1.1
 [0.1.0]: https://github.com/NeuralHerd/holycow/releases/tag/v0.1.0

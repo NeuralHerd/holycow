@@ -4,7 +4,7 @@ description: Use when the user wants to map or resume an uncertain effort spanni
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # hc-compass

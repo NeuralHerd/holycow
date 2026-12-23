@@ -4,7 +4,7 @@ description: Use when the user wants to turn agreed ideas, decisions, a plan, or
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # hc-plan

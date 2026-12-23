@@ -4,7 +4,7 @@ description: Use when the user asks to refine or stress-test an idea, requiremen
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # hc-refine

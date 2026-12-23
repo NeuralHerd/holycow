@@ -4,7 +4,7 @@ description: Use when the user wants to initialize, inspect, or refresh a reposi
 license: MIT
 disable-model-invocation: true
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # holycow-init

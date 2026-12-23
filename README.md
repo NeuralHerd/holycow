@@ -64,8 +64,8 @@ Each skill records its HolyCow version in the `metadata.version` field of its `S
 The commands above follow `main`. To install a fixed release instead, clone its tag and install from that folder:
 
 ```sh
-git clone --branch v0.1.0 --depth 1 https://github.com/NeuralHerd/holycow.git holycow-0.1.0
-npx skills@latest add ./holycow-0.1.0 -g -a claude-code codex cursor --skill '*'
+git clone --branch v0.1.1 --depth 1 https://github.com/NeuralHerd/holycow.git holycow-0.1.1
+npx skills@latest add ./holycow-0.1.1 -g -a claude-code codex cursor --skill '*'
 ```
 
 Keep that folder if the installer links to it.
