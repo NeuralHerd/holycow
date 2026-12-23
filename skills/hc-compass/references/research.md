@@ -12,7 +12,7 @@ This skill defines the coordination behavior, not a new agent runtime. Use the t
 
 ## Dispatch a bounded batch
 
-Start with a small batch, normally two researchers, within the user's budget and available capacity. Send only ready, unclaimed questions without dependencies on each other's findings. Keep independent discussion moving if the user is available.
+Start with a small batch, normally two researchers, within the user's budget and available capacity. Send only ready, unclaimed questions without dependencies on each other's findings. Keep independent discussion moving if the user is available, but bring results into the next round instead of changing questions they are already answering.
 
 Record which question each researcher owns and its returned agent or pane identity. Give each researcher:
 

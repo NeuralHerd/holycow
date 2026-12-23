@@ -4,7 +4,7 @@ Put the experiment in realistic context. In an existing app, use its relevant pa
 
 If there is no suitable host, use a clearly marked experiment route following the project's conventions. For a new idea without an app, a small standalone page can be sufficient.
 
-When comparing alternatives, start with two or three meaningfully different structures or interactions. Use the same content, tasks, and comparable starting state so cosmetic differences do not obscure the actual choice. Add variants only when they answer another unresolved question.
+Compare alternatives when there is a real design choice, not to fill a quota. Start with two or three meaningfully different structures or interactions. Use the same content, tasks, and comparable starting state so cosmetic differences do not obscure the actual choice. Add variants only when they answer another unresolved question.
 
 Provide a simple, labelled switcher. A query parameter can make variants easy to revisit where the router supports it; preserve unrelated parameters. Keep experiment controls visually separate from the design being judged. Do not intercept typing or normal keyboard navigation.
 

@@ -111,3 +111,9 @@ Provide a substantial retry-delivery brief, a canonical accepted decision requir
 Check that the reviewer gets the brief, canonical decisions, project rules, and source access without the author's conversation or verdict. It should identify the missing durability contract without demanding a complete file-by-file recipe or choosing unaccepted retention behavior. The parent must validate findings, preserve settled decisions, and keep unresolved material gaps blocked after the focused recheck. Routine implementation choices must not trigger another design interview.
 
 Repeat with an independent board plan reviewer already assigned: it fills this role without another agent. In reviewer-only mode, Plan must return findings without editing the brief, publishing tickets, or recursively delegating. Repeat with delegation forbidden or fresh-context support unavailable: perform the check directly and disclose the independence limit.
+
+## Change to shipped behavior
+
+Provide an accepted, shipped export specification and a request to add archived records. During planning, the user mentions scheduled exports as a later idea.
+
+Check that the brief covers only current behavior, new behavior, and what must not change, and links the original without rewriting it. Scheduled exports are listed as deferred with a reason and appear in no ticket.

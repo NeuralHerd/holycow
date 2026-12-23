@@ -20,7 +20,7 @@ Reduce the reproducer where useful, changing one input or condition at a time wh
 
 Consider plausible competing explanations. For each useful hypothesis, state a prediction and a probe that could distinguish it from the others. Share the leading explanation and next probe when the investigation is substantial; continue authorized work without requiring another approval for each routine probe.
 
-Prefer debugger inspection, targeted logs, traces, or focused experiments at the relevant boundary. Each probe should answer a specific question. Change one causal variable at a time when feasible and record confounding changes when it is not. Revise the explanation when evidence contradicts it rather than layering more patches onto an unsupported theory.
+Prefer debugger inspection, targeted logs, traces, or focused experiments at the relevant boundary. Each probe should answer a specific question. Change one causal variable at a time when feasible and record confounding changes when it is not. Revise the explanation when evidence contradicts it rather than layering more patches onto an unsupported theory. When two fixes based on the same explanation have failed, stop: write down the assumption they share and test it directly before trying a third.
 
 Use revision or configuration comparison when it helps isolate a regression, while preserving the user's current work. Do not reset the checkout, start a history-changing investigation, or create another checkout contrary to the user's repository workflow.
 
@@ -32,9 +32,11 @@ Establish a baseline for the affected workload before optimizing. Use timings, a
 
 Repeat measurements enough to expose relevant variation and report the conditions and observed results. Use an agreed target when one exists; otherwise describe the measured change without inventing a performance requirement. Faster execution must still preserve the required behavior.
 
+Before reporting a number, name what limits it, using a profile or counters rather than a guess from the code. Rule out that it measured errors, cached or skipped work, or code that never ran. A difference smaller than the run-to-run spread is not a measurable change.
+
 ## Verify the correction or hand off the diagnosis
 
-When a fix is requested and the cause is supported, make the smallest correction and use the existing [verification guidance](verification.md). Put regression coverage at a boundary that exercises the actual failure pattern. A helper test that omits the triggering interaction cannot establish that the original bug is fixed.
+When a fix is requested and the cause is supported, make the smallest correction and use the existing [verification guidance](verification.md). Ask whether the state that triggered the failure is legitimate. If it is, handle it where the code broke. If it should never exist, a guard there hides the fault, so correct what produced it. Look for the same fault in sibling code paths; fix those within scope and report the rest. Put regression coverage at a boundary that exercises the actual failure pattern. A helper test that omits the triggering interaction cannot establish that the original bug is fixed.
 
 Re-run the original scenario as well as the focused regression check. For intermittent or performance issues, compare relevant trials or measurements under equivalent conditions and retain uncertainty where the evidence is limited. Explain any missing regression coverage or unavailable integration check.
 

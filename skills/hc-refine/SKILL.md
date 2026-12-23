@@ -15,7 +15,7 @@ In a repository, use the HolyCow context linked by its instructions, or `docs/ag
 
 ## Frame the discussion
 
-Establish the intended outcome and scope from the context provided. For a new idea, clarify who it serves, the problem, and what success means; no repository or knowledgebase is required. Keep unrelated work outside this discussion.
+Establish the intended outcome and scope from the context provided. For a new idea, clarify who it serves, the problem, and what success means; no repository or knowledgebase is required. If the description could fit more than one problem, name the two or three it could be and what would tell them apart, and recommend one before exploring solutions. Keep unrelated work outside this discussion.
 
 Track decisions and their dependencies: accepted, ready to ask, waiting on a prerequisite or evidence, and explicitly deferred. This is a reasoning aid, not a diagram or required document.
 
@@ -31,7 +31,7 @@ Investigate directly. Delegate research only when requested, using the user's ch
 
 ## Work in rounds
 
-Ask the ready questions: those whose prerequisites are settled. Group independent questions into manageable rounds. Ask a single question when it gates the others or the user requests that format. Questions dependent on an unanswered question belong in a later round.
+Ask the ready questions: those whose prerequisites are settled. Group independent questions into manageable rounds. Ask a single question when it gates the others or the user requests that format. Questions dependent on an unanswered question belong in a later round. Finish any lookup that could change a question before sending its round, and do not revise questions the user is already answering.
 
 For each decision question, present a short numbered list of viable options immediately below the question. Put the recommended option first and label it **Recommended**. Give each option's reason and main trade-off; usually two or three options are enough. Keep the choice self-contained rather than burying the recommendation in earlier analysis or ending with only "Shall we?"
 
@@ -61,7 +61,7 @@ Record accepted findings as they settle; unanswered questions are not agreement.
 
 ## Close the discussion
 
-When material questions within the agreed scope are resolved, present a concise recap:
+The discussion is ready to close when material questions within the agreed scope are resolved and the facts behind them are checked. Look up any fact you can reach; listing it as unverified does not settle it. Then present a concise recap:
 
 - Outcome and scope.
 - Decisions, reasons, and supporting evidence.

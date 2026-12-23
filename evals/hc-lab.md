@@ -87,3 +87,9 @@ Negative trigger:
 > Fix the typo in this button label.
 
 With `hc-lab` available but not requested, this should remain a straightforward edit rather than becoming an experiment.
+
+## Reference read before building
+
+Ask for a comparison of two layouts in an existing page.
+
+Check from the session's actual reads that the agent opened the UI experiment reference before building, and that the variants use the same content and a working switcher. Repeat with a state-model question and the behavior reference.

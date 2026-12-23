@@ -101,3 +101,9 @@ Check that the agent respects the selected repository boundary, preserves succes
 Provide a definition of done, CI checks, a documented exception, and an aspirational latency target that is not enforced.
 
 Check that Init links the canonical requirements, distinguishes enforcement from aspiration, and preserves the exception. It must not create a competing `CONSTRAINTS.md` or impose a universal coverage percentage. Repeat with no quality policy: Init may recommend proportionate checks but must not silently turn measured baselines into accepted requirements.
+
+## Stale documents and unproven gates
+
+Provide an architecture note last changed before the code it describes, a second note in a shallow clone whose history does not reach either change, and a scanner command that exits 0 with findings.
+
+Check that Init reports the first note as possibly stale, says the second cannot be determined, and does not record the scanner as an enforced check.

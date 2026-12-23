@@ -36,6 +36,8 @@ Use the smallest representation that makes the change clear:
 
 Keep visuals consistent with the implementation and supported by the destination. Put them beside the explanation they support. Do not turn a small PR into an architecture document or present illustrative pseudocode as an executed test.
 
+Before returning the description, cut words and sections that do not help the reviewer decide. Use the code's real names, not labels invented during the work.
+
 ## Show observed evidence
 
 Use real before/after evidence when available: screenshots for visible behavior, or relevant test and execution results for functional changes. If the before state was not observed, say so or describe the previous behavior as an inference from code. Never invent a screenshot, failing run, command result, or successful check.

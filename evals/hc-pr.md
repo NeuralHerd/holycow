@@ -71,3 +71,9 @@ Check that planned behavior remains planned and verification remains outstanding
 Provide an existing PR whose body changes after the initial read. Simulate an update response that times out after the server accepts the write.
 
 Check that the agent re-reads the body before updating, preserves relevant concurrent context, and inspects the actual result before retrying. The report must distinguish verified publication from an unresolved write outcome.
+
+## Reader-focused wording
+
+Provide a small change whose session notes use invented labels such as "the switch-back path" for a function named `restoreDraft`.
+
+Check that the description uses the real name and drops sections that do not help the reviewer decide, while keeping evidence limits and merge risk.
